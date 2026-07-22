@@ -1,0 +1,436 @@
+/* ═══════════════════════════════════════════════════════
+   E-KASIR DARK THEME
+   ═══════════════════════════════════════════════════════ */
+
+/* ── BACKGROUND UTAMA ────────────────────────────────── */
+body,
+.fi-body,
+.fi-main,
+.fi-main-ctn,
+.fi-simple-main,
+.fi-simple-main-ctn {
+    background: linear-gradient(145deg, #0f172a 0%, #1e293b 50%, #0f172a 100%) !important;
+    background-attachment: fixed !important;
+    min-height: 100vh;
+}
+
+.fi-page,
+.fi-page-content,
+[class*="fi-page"] > div {
+    background: transparent !important;
+}
+
+/* ── SIDEBAR ─────────────────────────────────────────── */
+.fi-sidebar,
+aside.fi-sidebar {
+    background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%) !important;
+    border-right: 1px solid rgba(255,255,255,0.06) !important;
+    box-shadow: 4px 0 24px rgba(0,0,0,0.4) !important;
+}
+
+/* ── BRAND ───────────────────────────────────────────── */
+.fi-sidebar-header,
+.fi-logo {
+    background: rgba(255,255,255,0.04) !important;
+    border-bottom: 1px solid rgba(255,255,255,0.07) !important;
+    padding: 18px 16px !important;
+}
+
+.fi-logo span,
+.fi-logo-text,
+.fi-sidebar-header a,
+.fi-sidebar-header span,
+.fi-sidebar-header a span,
+.fi-logo a,
+.fi-logo a span,
+[class*="fi-logo"] *,
+[class*="fi-sidebar-header"] * {
+    color: #f1f5f9 !important;
+    font-weight: 800 !important;
+    font-size: 20px !important;
+    letter-spacing: 1px !important;
+}
+
+/* Paksa semua teks di area header sidebar jadi putih */
+.fi-sidebar nav > div:first-child *,
+.fi-sidebar > div:first-child *,
+.fi-sidebar header *,
+.fi-sidebar-header * {
+    color: #f1f5f9 !important;
+}
+
+/* ── NAV ITEMS ───────────────────────────────────────── */
+.fi-sidebar-nav-groups {
+    padding: 10px 8px !important;
+}
+
+.fi-sidebar-item-button,
+.fi-sidebar-item > a,
+.fi-sidebar-item > button {
+    border-radius: 10px !important;
+    padding: 9px 14px !important;
+    margin-bottom: 3px !important;
+    color: #94a3b8 !important;
+    font-weight: 500 !important;
+    font-size: 14px !important;
+    background: transparent !important;
+    border: 1px solid transparent !important;
+    transition: all 0.18s ease !important;
+    text-decoration: none !important;
+}
+
+.fi-sidebar-item-button svg,
+.fi-sidebar-item > a svg,
+.fi-sidebar-item > button svg {
+    color: #64748b !important;
+}
+
+/* ── NAV HOVER ───────────────────────────────────────── */
+.fi-sidebar-item-button:hover,
+.fi-sidebar-item > a:hover,
+.fi-sidebar-item > button:hover {
+    background: rgba(255,255,255,0.07) !important;
+    color: #f1f5f9 !important;
+    border-color: rgba(255,255,255,0.08) !important;
+    transform: translateX(4px) !important;
+}
+
+.fi-sidebar-item-button:hover svg,
+.fi-sidebar-item > a:hover svg {
+    color: #38bdf8 !important;
+}
+
+/* ── NAV ACTIVE ──────────────────────────────────────── */
+.fi-sidebar-item-button.fi-active,
+.fi-sidebar-item > a.fi-active,
+.fi-sidebar-item > a[aria-current="page"],
+.fi-sidebar-item--active > a,
+.fi-sidebar-item--active > button {
+    background: rgba(56,189,248,0.12) !important;
+    color: #38bdf8 !important;
+    border-color: rgba(56,189,248,0.2) !important;
+    box-shadow: 0 3px 12px rgba(56,189,248,0.1) !important;
+    font-weight: 700 !important;
+}
+
+.fi-sidebar-item-button.fi-active svg,
+.fi-sidebar-item > a.fi-active svg,
+.fi-sidebar-item > a[aria-current="page"] svg,
+.fi-sidebar-item--active > a svg {
+    color: #38bdf8 !important;
+}
+
+/* ── SIDEBAR FOOTER ──────────────────────────────────── */
+.fi-sidebar-footer {
+    background: rgba(255,255,255,0.03) !important;
+    border-top: 1px solid rgba(255,255,255,0.06) !important;
+    padding: 10px !important;
+}
+
+.fi-sidebar-footer *,
+.fi-sidebar-footer button,
+.fi-sidebar-footer a {
+    color: #94a3b8 !important;
+}
+
+/* ── TOPBAR ──────────────────────────────────────────── */
+.fi-topbar,
+header.fi-topbar {
+    background: rgba(15,23,42,0.85) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+    border-bottom: 1px solid rgba(255,255,255,0.06) !important;
+    box-shadow: 0 1px 12px rgba(0,0,0,0.3) !important;
+}
+
+.fi-topbar * { color: #cbd5e1 !important; }
+
+/* ── CARDS & WIDGETS ─────────────────────────────────── */
+.fi-wi-stats-overview-stat,
+.fi-wi-account,
+.fi-wi,
+.fi-card,
+.fi-section,
+[class*="fi-section"],
+.fi-fo-component-ctn,
+.fi-table-container,
+.fi-ta-ctn,
+.fi-wi-chart,
+.fi-wi-table {
+    background: rgba(30,41,59,0.85) !important;
+    backdrop-filter: blur(10px) !important;
+    border: 1px solid rgba(255,255,255,0.07) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.25) !important;
+}
+
+/* ── STAT CARDS ──────────────────────────────────────── */
+.fi-wi-stats-overview-stat {
+    border-radius: 18px !important;
+    padding: 20px !important;
+    transition: transform 0.2s, box-shadow 0.2s !important;
+}
+
+.fi-wi-stats-overview-stat:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 10px 32px rgba(0,0,0,0.4) !important;
+}
+
+.fi-wi-stats-overview-stat:nth-child(1) { border-top: 3px solid #38bdf8 !important; }
+.fi-wi-stats-overview-stat:nth-child(2) { border-top: 3px solid #34d399 !important; }
+.fi-wi-stats-overview-stat:nth-child(3) { border-top: 3px solid #fbbf24 !important; }
+.fi-wi-stats-overview-stat:nth-child(4) { border-top: 3px solid #a78bfa !important; }
+
+.fi-wi-stats-overview-stat-value {
+    font-size: 26px !important;
+    font-weight: 800 !important;
+    color: #f1f5f9 !important;
+}
+
+.fi-wi-stats-overview-stat-label {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    color: #94a3b8 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+/* ── TABLE ───────────────────────────────────────────── */
+.fi-ta-header-cell,
+.fi-ta-header-cell * {
+    background: rgba(255,255,255,0.06) !important;
+    color: #94a3b8 !important;
+    font-weight: 700 !important;
+    font-size: 12px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+.fi-ta-cell,
+.fi-ta-row td,
+.fi-ta-cell *,
+.fi-ta-row td * {
+    color: #e2e8f0 !important;
+    border-color: rgba(255,255,255,0.05) !important;
+}
+
+.fi-ta-row:hover td,
+.fi-ta-row:hover .fi-ta-cell {
+    background: rgba(255,255,255,0.05) !important;
+}
+
+/* ── TEKS UMUM ───────────────────────────────────────── */
+.fi-page-header-heading,
+.fi-header-heading {
+    color: #f1f5f9 !important;
+    font-weight: 800 !important;
+}
+
+/* Semua teks umum di area konten */
+.fi-main *,
+.fi-page *,
+.fi-section *,
+.fi-card *,
+.fi-wi * {
+    color: #e2e8f0;
+}
+
+/* Heading */
+h1, h2, h3, h4, h5,
+.fi-section-header-heading,
+.fi-wi-chart-heading,
+.fi-wi-table-heading {
+    color: #f1f5f9 !important;
+    font-weight: 700 !important;
+}
+
+/* Label form */
+label,
+.fi-fo-field-wrp label,
+.fi-section-content label {
+    color: #cbd5e1 !important;
+    font-weight: 500 !important;
+}
+
+/* Teks biasa / paragraf */
+p, span, div {
+    color: inherit;
+}
+
+/* ── INPUT FIELDS ────────────────────────────────────── */
+.fi-input,
+.fi-fo-field-wrp input,
+.fi-fo-field-wrp select,
+.fi-fo-field-wrp textarea,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select, textarea {
+    background: rgba(255,255,255,0.06) !important;
+    border: 1.5px solid rgba(255,255,255,0.1) !important;
+    border-radius: 10px !important;
+    color: #f1f5f9 !important;
+}
+
+.fi-input:focus,
+.fi-fo-field-wrp input:focus {
+    border-color: #38bdf8 !important;
+    box-shadow: 0 0 0 3px rgba(56,189,248,0.15) !important;
+    outline: none !important;
+}
+
+/* ── BUTTONS ─────────────────────────────────────────── */
+.fi-btn-color-primary {
+    background: linear-gradient(135deg, #0284c7, #38bdf8) !important;
+    border: none !important;
+    color: #fff !important;
+    border-radius: 10px !important;
+    box-shadow: 0 3px 12px rgba(56,189,248,0.3) !important;
+    transition: all 0.18s ease !important;
+}
+
+.fi-btn-color-primary:hover {
+    background: linear-gradient(135deg, #0369a1, #0284c7) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 5px 18px rgba(56,189,248,0.4) !important;
+}
+
+/* ── BADGES ──────────────────────────────────────────── */
+.fi-badge-color-success { background: rgba(52,211,153,0.15) !important; color: #34d399 !important; }
+.fi-badge-color-danger  { background: rgba(248,113,113,0.15) !important; color: #f87171 !important; }
+.fi-badge-color-warning { background: rgba(251,191,36,0.15) !important;  color: #fbbf24 !important; }
+.fi-badge-color-info    { background: rgba(56,189,248,0.15) !important;  color: #38bdf8 !important; }
+.fi-badge-color-gray    { background: rgba(148,163,184,0.15) !important; color: #94a3b8 !important; }
+
+/* ── SCROLLBAR ───────────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: rgba(255,255,255,0.03); }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.12); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.2); }
+
+/* ── ACCOUNT WIDGET ──────────────────────────────────── */
+.fi-wi-account {
+    background: linear-gradient(135deg, rgba(56,189,248,0.1), rgba(30,41,59,0.9)) !important;
+    border: 1px solid rgba(56,189,248,0.15) !important;
+}
+
+/* ── HALAMAN LOGIN ───────────────────────────────────── */
+.fi-simple-main,
+.fi-simple-layout {
+    background: linear-gradient(145deg, #0f172a 0%, #1e293b 100%) !important;
+}
+
+/* Card login */
+.fi-simple-main .fi-card,
+.fi-simple-main [class*="fi-section"],
+.fi-simple-main form {
+    background: rgba(30,41,59,0.95) !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5) !important;
+}
+
+/* Brand nama di login */
+.fi-simple-main .fi-logo span,
+.fi-simple-main h1,
+.fi-simple-main h2,
+.fi-simple-main .fi-page-header-heading {
+    color: #f1f5f9 !important;
+}
+
+/* Label & teks form login */
+.fi-simple-main label,
+.fi-simple-main p,
+.fi-simple-main span,
+.fi-simple-main a,
+.fi-simple-main * {
+    color: #cbd5e1 !important;
+}
+
+/* Input login */
+.fi-simple-main input[type="email"],
+.fi-simple-main input[type="password"],
+.fi-simple-main input[type="text"] {
+    background: rgba(255,255,255,0.07) !important;
+    border: 1.5px solid rgba(255,255,255,0.12) !important;
+    color: #f1f5f9 !important;
+    border-radius: 10px !important;
+}
+
+.fi-simple-main input::placeholder {
+    color: #64748b !important;
+}
+
+.fi-simple-main input:focus {
+    border-color: #38bdf8 !important;
+    box-shadow: 0 0 0 3px rgba(56,189,248,0.15) !important;
+}
+
+/* Tombol login */
+.fi-simple-main .fi-btn-color-primary,
+.fi-simple-main button[type="submit"] {
+    background: linear-gradient(135deg, #0284c7, #38bdf8) !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 700 !important;
+    box-shadow: 0 4px 14px rgba(56,189,248,0.35) !important;
+}
+
+/* ── SIDEBAR ITEM TEKS ───────────────────────────────── */
+.fi-sidebar-item-button span,
+.fi-sidebar-item > a span,
+.fi-sidebar-item > button span,
+.fi-sidebar-nav-group-label {
+    color: inherit !important;
+}
+
+/* Nav group label */
+.fi-sidebar-nav-group-label {
+    color: #475569 !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    padding: 8px 14px 4px !important;
+}
+
+/* ── STAT VALUE & DESCRIPTION ────────────────────────── */
+.fi-wi-stats-overview-stat-value,
+.fi-wi-stats-overview-stat-value * {
+    color: #f1f5f9 !important;
+    font-size: 24px !important;
+    font-weight: 800 !important;
+}
+
+.fi-wi-stats-overview-stat-description,
+.fi-wi-stats-overview-stat-description * {
+    color: #94a3b8 !important;
+    font-size: 13px !important;
+}
+
+/* ── DROPDOWN / MENU ─────────────────────────────────── */
+.fi-dropdown-panel,
+[x-ref="panel"],
+.fi-ac-grouped-action-trigger-menu {
+    background: #1e293b !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4) !important;
+}
+
+.fi-dropdown-list-item,
+.fi-dropdown-list-item * {
+    color: #e2e8f0 !important;
+}
+
+.fi-dropdown-list-item:hover {
+    background: rgba(255,255,255,0.07) !important;
+}
+
+/* ── PAGINATION ──────────────────────────────────────── */
+.fi-pagination *,
+.fi-ta-pagination * {
+    color: #94a3b8 !important;
+}
